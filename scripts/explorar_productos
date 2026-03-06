@@ -1,0 +1,8 @@
+import pandas as pd
+
+df = pd.read_csv("outputs/vinos_alcoholes_1999_2026.csv")
+
+# Ver cada producto único para decidir su Tipo y Variedad
+productos = sorted(df["Producto"].unique().tolist())
+for p in productos:
+    print(p)
